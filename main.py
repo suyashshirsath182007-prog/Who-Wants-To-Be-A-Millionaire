@@ -2,10 +2,6 @@
 import random
 import time
 
-# ==========================================
-# 🤑 WHO WANTS TO BE A MILLIONAIRE?
-# ==========================================
-
 print("=" * 50)
 print("       🤑 WHO WANTS TO BE A MILLIONAIRE?")
 print("=" * 50)
@@ -122,9 +118,6 @@ safe_levels = [4, 9]
 money_won = 0
 
 
-# ==========================================
-# LIFELINE FUNCTIONS
-# ==========================================
 
 def use_5050(question):
     print("\n🎯 50:50 LIFELINE")
@@ -283,9 +276,7 @@ else:
     money_won = prizes[-1]
 
 
-# ==========================================
-# FINAL RESULT
-# ==========================================
+
 
 print("\n" + "=" * 50)
 print("             🏆 GAME OVER")
